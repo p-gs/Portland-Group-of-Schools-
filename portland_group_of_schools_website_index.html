@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portland Group of Schools</title>
+  <style>
+    :root{
+      --vivid-red:#D9382A;
+      --midnight-blue:#0B2240;
+      --gold:#C9A233;
+      --white:#ffffff;
+      --max-width:1100px;
+      --radius:12px;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{margin:0;background:linear-gradient(180deg,var(--white),#fbfbff);color:var(--midnight-blue);}
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px;}
+    header{background:var(--midnight-blue);color:var(--white);padding:18px 0;border-radius:0 0 18px 18px}
+    .brand{display:flex;gap:18px;align-items:center}
+    .logo{width:72px;height:72px;background:linear-gradient(135deg,var(--vivid-red),var(--midnight-blue));border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:26px;box-shadow:0 6px 20px rgba(11,34,64,0.25)}
+    nav{margin-left:auto}
+    nav a{color:var(--white);text-decoration:none;margin:0 10px;font-weight:600}
+    .hero{display:flex;gap:28px;align-items:center;padding:34px 0}
+    .hero-left{flex:1}
+    h1{margin:0 0 8px 0;font-size:34px}
+    .motto{color:var(--gold);font-weight:700}
+    .cta{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:10px;background:var(--vivid-red);color:var(--white);text-decoration:none;font-weight:700}
+    .card{background:var(--white);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(11,34,64,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    section{margin:22px 0}
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{padding:6px 0}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #eee}
+    .subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    footer{padding:28px 0;text-align:center;color:#444}
+    .download-btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--midnight-blue),var(--vivid-red));color:var(--white);text-decoration:none;font-weight:700}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}nav{margin-top:12px;text-align:right}
+    .brand{flex-direction:column;align-items:flex-start} .logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">PG</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">Portland Group of Schools</div>
+          <div style="font-size:13px;opacity:0.9">Where ambition meets opportunity</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#grades">Grades & Fees</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Portland Group of Schools</h1>
+        <div class="motto">Where ambition meets opportunity</div>
+        <p style="margin-top:12px;max-width:620px">Portland Group of Schools is a Grade 1–12 school located in the heart of Johannesburg CBD. We provide a balanced academic, cultural and sporting programme that prepares learners to thrive.</p>
+        <a class="cta" href="#admissions">Apply / Admissions</a>
+      </div>
+      <div style="width:360px" class="card">
+        <strong>Contact</strong>
+        <ul class="contact-list" style="margin-top:8px">
+          <li>Address: 187 Fox Street, Johannesburg CBD</li>
+          <li>WhatsApp: 083 815 4388</li>
+          <li>Landline: +27 10 516 0823</li>
+        </ul>
+        <div style="margin-top:12px"><strong>School type:</strong> Grade 1 — 12</div>
+        <div style="margin-top:10px"><a class="download-btn" href="/files/portland_application.pdf" download>Download Application (PDF)</a></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="card">
+        <h2>About Portland Group of Schools</h2>
+        <p>Portland Group of Schools is committed to academic excellence, personal growth and community engagement. Our staff are dedicated to creating a safe, inclusive and motivating environment where every learner can set ambitious goals and access opportunities to achieve them.</p>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <div class="card">
+        <h2>Admissions & Application</h2>
+        <p>To apply, please download and complete the application PDF and submit it together with the required supporting documents listed in the form. You can hand in documents at the school office or email admissions@portlandschools.example (replace with school's official email).</p>
+        <ol>
+          <li>Download the application form (PDF)</li>
+          <li>Complete learner details, school history, guardian occupation, fees-responsible person, next of kin and declaration</li>
+          <li>Attach the required documents (ID copy of person responsible for fees, proof of residence, child's birth certificate, latest school report, inoculation certificate, proof of income)</li>
+          <li>Submit at the school office or scan and email</li>
+        </ol>
+        <p><a class="download-btn" href="/files/portland_application.pdf" download>Download application (PDF)</a></p>
+      </div>
+    </section>
+
+    <section id="grades">
+      <div class="card">
+        <h2>Grades & Fees</h2>
+        <p>School fees are charged per month.</p>
+        <table>
+          <thead>
+            <tr><th>Grade</th><th>Monthly Fee (ZAR)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Grade 1–3</td><td>R650</td></tr>
+            <tr><td>Grade 4–6</td><td>R800</td></tr>
+            <tr><td>Grade 7–9</td><td>R1000</td></tr>
+            <tr><td>Grade 10</td><td>R1200</td></tr>
+            <tr><td>Grade 11</td><td>R1400</td></tr>
+            <tr><td>Grade 12</td><td>R1600</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="subjects">
+      <div class="card">
+        <h2>Subjects & Curriculum</h2>
+        <div class="subjects">
+          <div>
+            <strong>Grade 1–3</strong>
+            <ul><li>English</li><li>Mathematics</li><li>IsiZulu</li><li>Life Skills</li></ul>
+          </div>
+          <div>
+            <strong>Grade 4–6</strong>
+            <ul><li>English</li><li>Mathematics</li><li>Life Skills</li><li>IsiZulu</li><li>Social Sciences</li><li>Natural Sciences & Technology</li></ul>
+          </div>
+          <div>
+            <strong>Grade 7–9</strong>
+            <ul><li>English</li><li>Mathematics</li><li>Life Orientation</li><li>Creative Arts</li><li>Natural Sciences</li><li>Technology</li><li>EMS (Economic Management Sciences)</li><li>IsiZulu</li><li>Social Sciences</li></ul>
+          </div>
+          <div>
+            <strong>FET Grade 10–12 (Compulsory & Electives)</strong>
+            <p><em>Compulsory:</em> Home Language (English or isiZulu), First Additional Language (Afrikaans / English / isiZulu), Mathematics or Mathematical Literacy.</p>
+            <p><em>Sciences:</em> Geography, Life Sciences, Physical Sciences, Computer Applications Technology (CAT).</p>
+            <p><em>Commerce:</em> CAT / Tourism, Economics, Business Studies, Accounting.</p>
+            <p><em>Humanities:</em> Tourism, Business Studies, History, Economics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact & Location</h2>
+        <p><strong>Address:</strong> 187 Fox Street, Johannesburg CBD</p>
+        <p><strong>WhatsApp:</strong> 083 815 4388</p>
+        <p><strong>Landline:</strong> +27 10 516 0823</p>
+        <p>If you need a school tour or have questions about admissions, please contact our admissions office.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="font-weight:700">Portland Group of Schools</div>
+      <div style="margin-top:6px;font-size:13px">&copy; Portland Group of Schools — Where ambition meets opportunity</div>
+    </div>
+  </footer>
+</body>
+</html>
